@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "title": "章鱼 AI.每日研报",
-  "id": "20261224T002934+0800-0a95344a",
-  "generated_at": "2026-12-24T00:29:34+08:00",
+  "id": "20261224T152046+0800-0a95344a",
+  "generated_at": "2026-12-24T15:20:46+08:00",
   "date": "2026-12-24",
-  "time": "00:29",
-  "edition": "晚报",
+  "time": "15:20",
+  "edition": "早报",
   "source": {
     "repository": "k-macao/007",
     "commit": "0a95344ac45182b529825042485c3613d423a524",
@@ -13,66 +13,66 @@
     "analysis": "007-rule",
     "window_hours": 24
   },
-  "sample_count": 149,
+  "sample_count": 146,
   "source_count": 12,
   "probability": {
-    "long": 59,
-    "short": 41,
+    "long": 55,
+    "short": 45,
     "label": "谨慎乐观",
-    "note": "基于 149 条内容 · 007本地情绪模型"
+    "note": "基于 146 条内容 · 007本地情绪模型"
   },
   "topics": [
     {
-      "text": "美国三季度GDP终值维持4.3%，核心PCE小幅上修，经济增长与通胀压力并存",
-      "sentiment": "积极乐观",
-      "weight": 3.0,
-      "theme": "市场综合",
+      "text": "【今晚国内油价要降了 加满1箱油省11元】今天（12月24日）从国家发展改革委了解到",
+      "sentiment": "极度恐慌",
+      "weight": 2.5,
+      "theme": "能源 / 油价",
       "source_count": 1
     },
     {
-      "text": "油价大涨，黄金反跌！今晚美国PCE数据将如何影响美联储加息预期？",
+      "text": "美国PCE通胀超预期，经济增长仍强劲！美联储明年或再加息两次",
       "sentiment": "积极乐观",
-      "weight": 2.9,
+      "weight": 2.5,
       "theme": "利率 / 债市",
       "source_count": 1
     },
     {
-      "text": "FTAI Aviation Ltd.上涨4.2%，刷新日高",
+      "text": "【A股收评：三大股指集体收涨 人形机器板块掀涨停潮】A股三大指数集体小幅收红",
+      "sentiment": "极度恐慌",
+      "weight": 2.4,
+      "theme": "消费",
+      "source_count": 1
+    },
+    {
+      "text": "美国三季度GDP终值维持4.3%，核心PCE小幅上修，经济增长与通胀压力并存",
       "sentiment": "积极乐观",
-      "weight": 2.7,
+      "weight": 2.3,
+      "theme": "市场综合",
+      "source_count": 1
+    },
+    {
+      "text": "中国上证综指12月24日（周四）收盘上涨5.1点，涨幅：0.14%，报3583.72点",
+      "sentiment": "积极乐观",
+      "weight": 2.3,
+      "theme": "市场综合",
+      "source_count": 1
+    },
+    {
+      "text": "【China to cut gasoline and diesel prices fr…",
+      "sentiment": "极度恐慌",
+      "weight": 2.2,
       "theme": "AI / 算力",
       "source_count": 1
-    },
-    {
-      "text": "【美民主党参议员要求审查美国联邦统计机构独立性及数据公信力】美国民主党参议员伊丽莎白·…",
-      "sentiment": "极度恐慌",
-      "weight": 2.7,
-      "theme": "地缘 / 政策",
-      "source_count": 1
-    },
-    {
-      "text": "Anthropic股价上涨9.5% 总市值再次站上2万亿美元",
-      "sentiment": "积极乐观",
-      "weight": 2.7,
-      "theme": "汇率",
-      "source_count": 1
-    },
-    {
-      "text": "俄罗斯截至12月21日当周年初至今消费者价格上涨7.82%。",
-      "sentiment": "积极乐观",
-      "weight": 2.6,
-      "theme": "消费",
-      "source_count": 2
     }
   ],
   "risks": [
-    "极度恐慌标题已现（6条），恐慌若加速或快速逼近下轨25",
-    "原油、美债等避险信号叠加（16条），构成宏观扰动诱因",
+    "极度恐慌标题已现（9条），恐慌若加速或快速逼近下轨25",
+    "国债、油价等避险信号叠加（11条），构成宏观扰动诱因",
     "情绪过热上轨75未至，但反弹时需防乐观情绪快速冲高后回落"
   ],
   "opportunities": [
-    "情绪指数59处中枢偏上，距下轨25尚有34点缓冲空间",
-    "正面样本 17/149 条，可继续跟踪其是否扩散为板块主线"
+    "情绪指数55处中枢偏上，距下轨25尚有30点缓冲空间",
+    "正面样本 16/146 条，可继续跟踪其是否扩散为板块主线"
   ],
   "calendar": [
     {
